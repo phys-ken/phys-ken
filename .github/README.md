@@ -3,7 +3,7 @@
 <div align="center">
 <img src="https://avatars.githubusercontent.com/u/62343651?s=200&u=66fa1053ffb4b798bd22bc86d1a06210b68e5d7c&v=4" alt="phys-ken" width="150" style="border-radius: 50%;" />
 
-### 高校物理教員 | 趣味でプログラミング
+### 高校で物理・情報を教えています
 
 [![Website](https://img.shields.io/badge/🌐_Website-phys--ken-blue?style=for-the-badge)](https://phys-ken.github.io/phys-ken/)
 
@@ -13,8 +13,8 @@
 
 ## 👋 こんにちは
 
-公立高校で物理・情報を教えています。  
-趣味でソフトウェアを作っています。完璧じゃないけど、教育現場で使えるものを目指してます。
+高校で物理・情報を教えています。  
+採点ソフト「[採点侍](https://phys-ken.github.io/SaitenSamurai/)」や、ブラウザで動く授業ツールを作っています。完璧じゃないけど、教育現場で使えるものを目指してます。
 
 **📌 詳しくは → [https://phys-ken.github.io/phys-ken/](https://phys-ken.github.io/phys-ken/)**
 
@@ -33,17 +33,17 @@
 
 ---
 
-## � このリポジトリについて
+## 📂 このリポジトリについて
 
 ### 🇯🇵 日本語
 
-教育現場で使える物理・情報科教材の開発プロジェクトです。
+自己紹介サイト（[phys-ken.github.io/phys-ken](https://phys-ken.github.io/phys-ken/)）のソースです。
 
 **内容:**
-- 📄 研究発表資料・学術論文
-- 💻 校務支援・採点システム
-- 🔧 物理シミュレーション・実験支援Webアプリ
-- 🔍 教材検索システム
+- 💻 採点・校務ソフト（採点侍など）
+- 🔧 授業ツール（物理・化学のシミュレーション、実験・データ解析）
+- 📄 論文・学会発表の資料
+- 🔍 YPC例会資料の検索システム
 
 **技術:** MkDocs (Material) / GitHub Pages / Python / JavaScript
 
@@ -55,29 +55,11 @@
 
 Educational materials and tools for physics and computer science teaching.
 
-**Contents:** Research papers / School administration tools / Physics simulations / Material search system
+**Contents:** Grading software (SaitenSamurai) / Classroom tools for physics and chemistry / Research papers / Material search system
 
 **Tech:** MkDocs (Material) / GitHub Pages / Python / JavaScript
 
 **Note:** Hobby project - use at your own risk. Contact via GitHub Issues or Qiita. Response may be delayed due to school duties.
-
----
-
-<details>
-<summary>📊 GitHub Activity</summary>
-
-<br>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/phys-ken/phys-ken/main/profile-summary-card-output/solarized/0-profile-details.svg" alt="GitHub Activity" width="100%">
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/phys-ken/phys-ken/main/profile-summary-card-output/solarized/2-most-commit-language.svg" alt="Most Used Languages" width="48%">
-<img src="https://raw.githubusercontent.com/phys-ken/phys-ken/main/profile-summary-card-output/solarized/3-stats.svg" alt="GitHub Stats" width="48%">
-</p>
-
-</details>
 
 ---
 

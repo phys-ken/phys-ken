@@ -1,6 +1,6 @@
 site_name: phys-ken
 site_url: https://phys-ken.github.io/phys-ken/
-site_description: 高校物理教員の資料・ソフトウェア置き場
+site_description: 高校で物理・情報を教えています。採点ソフト「採点侍」や、ブラウザで動く授業ツールを作っています。
 
 theme:
   name: material
@@ -35,9 +35,9 @@ theme:
 
 nav:
   - ホーム: index.md
-  - 資料置き場: papers/index.md
-  - ソフトウェア: softwares/index.md
-  - ツール: tools/index.md
+  - 採点・校務ソフト: softwares/index.md
+  - 授業ツール: tools/index.md
+  - 資料・発表: papers/index.md
   - YPC検索: ypc_search/index.md
 
 markdown_extensions:
